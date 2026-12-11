@@ -1,0 +1,849 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sahana R | Junior Full Stack Developer — Doodle Portfolio</title>
+  <meta name="description" content="Hand-drawn doodle portfolio of Sahana R, Junior Full Stack Developer and B.Sc. Computer Science graduate building responsive web applications with PHP, JavaScript, MySQL, Java, and modern web technologies.">
+  <meta name="author" content="Sahana R">
+
+  <!-- Open Graph (last frame of hero.mp4) -->
+  <meta property="og:title" content="Sahana R | Junior Full Stack Developer">
+  <meta property="og:description" content="Explore Sahana R's hand-drawn portfolio sketchbook: skills, tools, experience, and real-world web projects.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/images/og-image.jpg">
+
+  <!-- Hand-drawn SVG Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='4' y='4' width='56' height='56' rx='16' fill='%23FFFFFF' stroke='%23141414' stroke-width='4'/%3E%3Cpath d='M32 13L36.5 27.5L51 32L36.5 36.5L32 51L27.5 36.5L13 32L27.5 27.5Z' fill='%23F26A1F' stroke='%23141414' stroke-width='3' stroke-linejoin='round'/%3E%3C/svg%3E">
+
+  <!-- Self-hosted WOFF2 Fonts (No CDN) -->
+  <link rel="stylesheet" href="assets/fonts/fonts.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Top Orange Scroll-Progress Line with Riding Pencil -->
+  <div class="scroll-progress-wrap" aria-hidden="true">
+    <div id="scrollProgressLine" class="scroll-progress-line"></div>
+    <div id="scrollPencil" class="scroll-pencil">
+      <svg width="26" height="26" viewBox="0 0 28 28" fill="none">
+        <g transform="rotate(35 14 14)">
+          <rect x="10" y="3" width="8" height="16" rx="1.5" fill="#F26A1F" stroke="#141414" stroke-width="2"/>
+          <polygon points="10,19 18,19 14,26" fill="#FFE9DC" stroke="#141414" stroke-width="2" stroke-linejoin="round"/>
+          <circle cx="14" cy="24.5" r="1" fill="#141414"/>
+          <line x1="10" y1="7" x2="18" y2="7" stroke="#141414" stroke-width="2"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+
+  <!-- 1. NAVBAR -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-container">
+      <a href="#hero" class="nav-logo" aria-label="Sahana home">
+        <span class="nav-logo-text">Sahana</span><span class="nav-logo-dot" aria-hidden="true">.</span>
+      </a>
+
+      <button
+        type="button"
+        id="navBurger"
+        class="nav-burger"
+        aria-controls="navMenu"
+        aria-expanded="false"
+        aria-label="Toggle navigation menu"
+      >
+        <svg class="burger-open" width="26" height="26" viewBox="0 0 26 26" fill="none" aria-hidden="true">
+          <path d="M4 7C9 6.2 17 7.6 22 6.8" stroke="#141414" stroke-width="2.6" stroke-linecap="round"/>
+          <path d="M4 13C10 13.7 16 12.4 22 13.2" stroke="#F26A1F" stroke-width="2.6" stroke-linecap="round"/>
+          <path d="M4 19C9 18.4 17 19.6 22 18.8" stroke="#141414" stroke-width="2.6" stroke-linecap="round"/>
+        </svg>
+        <svg class="burger-close" width="26" height="26" viewBox="0 0 26 26" fill="none" aria-hidden="true" hidden>
+          <path d="M6 6L20 20M20 6L6 20" stroke="#141414" stroke-width="2.8" stroke-linecap="round"/>
+        </svg>
+      </button>
+
+      <nav class="nav-menu" id="navMenu" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#experience" class="nav-link">Work</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+          <li><a href="#contact" class="btn btn-orange btn-nav">Let's talk</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- 2. HERO SECTION -->
+    <section class="hero-section" id="hero" aria-labelledby="hero-heading">
+      <!-- Drifting Arts Sketchbook Background -->
+      <div class="hero-arts-bg" aria-hidden="true"></div>
+
+      <div class="hero-stage">
+        <!-- Full viewport width 16:9 video, multiply blend, plays ONCE -->
+        <div class="hero-video-wrap">
+          <video
+            id="heroVideo"
+            class="hero-video"
+            autoplay
+            muted
+            playsinline
+            preload="auto"
+            poster="assets/video/hero-poster.jpg"
+            width="1280"
+            height="720"
+            aria-label="Hand-drawn character of Sahana writing Sahana's on screen"
+          >
+            <source src="assets/video/hero.mp4" type="video/mp4">
+          </video>
+        </div>
+
+        <!-- Fades in ~1s before video ends, positioned below handwritten "Sahana's" on the right -->
+        <div id="heroOverlayCopy" class="hero-overlay-copy" aria-live="polite">
+          <h1 id="hero-heading" class="sr-only">Sahana R — Junior Full Stack Developer</h1>
+          <p class="hero-tagline">Junior Full Stack Developer — Crafting Clean Web Apps</p>
+          <p class="hero-desc">
+            B.Sc. Computer Science graduate building reliable, responsive web applications with PHP, JavaScript, MySQL, Java, and modern frameworks.
+          </p>
+          <div class="hero-buttons">
+            <a href="#experience" class="btn btn-orange">View my work</a>
+            <a href="assets/resume/resume.pdf" download="Sahana_R_Resume.pdf" class="btn btn-white">Resume</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DIVIDER 1: Dashed curvy line + flying paper plane -->
+    <div class="plane-divider" data-plane-divider aria-hidden="true">
+      <svg class="plane-track-svg" viewBox="0 0 1200 100" fill="none" preserveAspectRatio="none">
+        <path class="plane-path" d="M20 70 C 260 10, 460 95, 680 38 C 860 -8, 1020 82, 1180 30" stroke="#141414" stroke-width="2.5" stroke-dasharray="10 10" stroke-linecap="round"/>
+      </svg>
+      <div class="paper-plane">
+        <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
+          <polygon points="3,18 33,8 22,30 16,21" fill="#F26A1F" stroke="#141414" stroke-width="2.4" stroke-linejoin="round"/>
+          <line x1="33" y1="8" x2="16" y2="21" stroke="#141414" stroke-width="2.2"/>
+        </svg>
+      </div>
+    </div>
+
+    <!-- 3. ABOUT SECTION (Illustration LEFT, Text RIGHT) -->
+    <section class="section about-section" id="about" aria-labelledby="about-heading">
+      <!-- Margin Doodles -->
+      <div class="margin-doodles" aria-hidden="true">
+        <span class="doodle-item doodle-left doodle-pos-1 anim-wiggle">
+          <!-- Pencil -->
+          <svg width="38" height="38" viewBox="0 0 40 40" fill="none"><g transform="rotate(-25 20 20)"><rect x="14" y="4" width="12" height="24" rx="2" fill="#FFFFFF" stroke="#141414" stroke-width="2.4"/><polygon points="14,28 26,28 20,37" fill="#FFE9DC" stroke="#141414" stroke-width="2.4" stroke-linejoin="round"/><line x1="14" y1="10" x2="26" y2="10" stroke="#F26A1F" stroke-width="2.6"/></g></svg>
+        </span>
+        <span class="doodle-item doodle-left doodle-pos-2 anim-spin">
+          <!-- Star -->
+          <svg width="34" height="34" viewBox="0 0 36 36" fill="none"><path d="M18 3L21.8 13.8L33 15.2L24.5 22.8L27 34L18 28.2L9 34L11.5 22.8L3 15.2L14.2 13.8Z" fill="#FFE9DC" stroke="#141414" stroke-width="2.4" stroke-linejoin="round"/></svg>
+        </span>
+        <span class="doodle-item doodle-right doodle-pos-1 anim-float">
+          <!-- Palette -->
+          <svg width="40" height="40" viewBox="0 0 42 42" fill="none"><path d="M22 5C11 5 4 13 4 22C4 31 12 37 21 36C26 35.5 27 30 24 27C22 25 25 22 30 22C35 22 38 18 38 14C38 9 31 5 22 5Z" fill="#FFFFFF" stroke="#141414" stroke-width="2.4"/><circle cx="14" cy="18" r="2.6" fill="#F26A1F"/><circle cx="21" cy="12" r="2.4" fill="#141414"/><circle cx="30" cy="14" r="2.4" fill="#F26A1F"/></svg>
+        </span>
+        <span class="doodle-item doodle-right doodle-pos-2 anim-wiggle">
+          <!-- Heart -->
+          <svg width="32" height="32" viewBox="0 0 34 34" fill="none"><path d="M17 29C17 29 5 21.5 5 12.5C5 8.5 8.2 5.5 12 5.5C14.5 5.5 16.2 7 17 8.8C17.8 7 19.5 5.5 22 5.5C25.8 5.5 29 8.5 29 12.5C29 21.5 17 29 17 29Z" fill="#FFE9DC" stroke="#F26A1F" stroke-width="2.5" stroke-linejoin="round"/></svg>
+        </span>
+      </div>
+
+      <div class="container about-grid">
+        <!-- Illustration LEFT (Two-layer animated + morphing pale orange blob) -->
+        <div class="about-illustration-wrap" id="aboutIllustration">
+          <div class="about-blob" aria-hidden="true"></div>
+          <img
+            src="assets/images/about-room.svg"
+            alt="Hand-drawn developer desk and studio room illustration"
+            class="about-layer-room"
+            width="460"
+            height="420"
+            loading="lazy"
+          >
+          <img
+            src="assets/images/sahana-portrait.png"
+            alt="Portrait of Sahana R"
+            class="about-layer-person"
+            width="1175"
+            height="1536"
+            loading="lazy"
+          >
+        </div>
+
+        <!-- Text RIGHT -->
+        <div class="about-content reveal-up">
+          <span class="doodle-label">Hello there!</span>
+          <h2 id="about-heading" class="section-heading" data-draw-underline>
+            I'm <span class="accent-orange">Sahana</span>, nice to meet you
+            <svg class="heading-squiggle" viewBox="0 0 260 18" fill="none" aria-hidden="true">
+              <path class="squiggle-path" d="M4 12 C 42 4, 78 16, 126 8 C 174 2, 214 15, 256 7" stroke="#F26A1F" stroke-width="4" stroke-linecap="round"/>
+            </svg>
+          </h2>
+
+          <p class="body-para">
+            I am a B.Sc. Computer Science graduate from Rajah Serfoji Government College, Thanjavur (2023–2026), interested in full-stack development, web applications, databases, and problem-solving. I enjoy learning new technologies and turning practical ideas into reliable software.
+          </p>
+          <p class="body-para">
+            I am proficient in developing web applications using PHP, JavaScript, MySQL, HTML5, and CSS3, with working knowledge of Java, Spring Boot, Express.js, Node.js, and React—plus familiarity with AI-powered tools for code generation, debugging, and improving development productivity.
+          </p>
+
+          <!-- Three Tilted Fact Cards -->
+          <div class="fact-cards-row">
+            <div class="fact-card tilt-left">
+              <span class="fact-value">7 Months</span>
+              <span class="fact-label">Full Stack Experience</span>
+            </div>
+            <div class="fact-card tilt-right">
+              <span class="fact-value">Tamil &amp; English</span>
+              <span class="fact-label">Native &amp; Professional</span>
+            </div>
+            <div class="fact-card tilt-left-sm">
+              <span class="fact-value">Senior Grade</span>
+              <span class="fact-label">English &amp; Tamil Typing</span>
+            </div>
+          </div>
+
+          <!-- Dashed Pill Chips -->
+          <div class="chips-wrap" aria-label="Focus areas">
+            <span class="dashed-chip">Full Stack Web Apps</span>
+            <span class="dashed-chip">Problem Solving</span>
+            <span class="dashed-chip">Database Design</span>
+            <span class="dashed-chip">REST APIs</span>
+            <span class="dashed-chip">AI-Assisted Coding</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DIVIDER 2 -->
+    <div class="plane-divider" data-plane-divider aria-hidden="true">
+      <svg class="plane-track-svg" viewBox="0 0 1200 100" fill="none" preserveAspectRatio="none">
+        <path class="plane-path" d="M1180 70 C 920 12, 710 92, 490 36 C 310 -8, 160 80, 20 28" stroke="#141414" stroke-width="2.5" stroke-dasharray="10 10" stroke-linecap="round"/>
+      </svg>
+      <div class="paper-plane">
+        <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
+          <polygon points="3,18 33,8 22,30 16,21" fill="#F26A1F" stroke="#141414" stroke-width="2.4" stroke-linejoin="round"/>
+          <line x1="33" y1="8" x2="16" y2="21" stroke="#141414" stroke-width="2.2"/>
+        </svg>
+      </div>
+    </div>
+
+    <!-- 4. SKILLS SECTION ("What I do & love doing": Text LEFT, Doodle RIGHT) -->
+    <section class="section skills-section" id="skills" aria-labelledby="skills-heading">
+      <div class="margin-doodles" aria-hidden="true">
+        <span class="doodle-item doodle-left doodle-pos-1 anim-float">
+          <!-- Brush -->
+          <svg width="38" height="38" viewBox="0 0 40 40" fill="none"><g transform="rotate(24 20 20)"><rect x="16" y="4" width="8" height="20" rx="2" fill="#FFFFFF" stroke="#141414" stroke-width="2.4"/><path d="M15 24H25C25 32 22 36 20 37C17 34 15 30 15 24Z" fill="#F26A1F" stroke="#141414" stroke-width="2.4"/></g></svg>
+        </span>
+        <span class="doodle-item doodle-left doodle-pos-2 anim-wiggle">
+          <!-- Scissors that snip -->
+          <svg class="snip-scissors" width="38" height="38" viewBox="0 0 40 40" fill="none"><circle cx="11" cy="29" r="5" fill="#FFE9DC" stroke="#141414" stroke-width="2.4"/><circle cx="29" cy="29" r="5" fill="#FFE9DC" stroke="#141414" stroke-width="2.4"/><line x1="14" y1="25" x2="27" y2="7" stroke="#141414" stroke-width="2.6" stroke-linecap="round"/><line x1="26" y1="25" x2="13" y2="7" stroke="#F26A1F" stroke-width="2.6" stroke-linecap="round"/></svg>
+        </span>
+        <span class="doodle-item doodle-right doodle-pos-1 anim-spin">
+          <!-- Swirl -->
+          <svg width="34" height="34" viewBox="0 0 36 36" fill="none"><path d="M18 18C18 14 23 13 25 16C27 20 22 25 17 24C11 23 10 15 15 10C21 5 30 9 30 18" stroke="#141414" stroke-width="2.5" stroke-linecap="round"/></svg>
+        </span>
+        <span class="doodle-item doodle-right doodle-pos-2 anim-float">
+          <!-- Sparkle -->
+          <svg width="32" height="32" viewBox="0 0 34 34" fill="none"><path d="M17 3L19.5 14.5L31 17L19.5 19.5L17 31L14.5 19.5L3 17L14.5 14.5Z" fill="#F26A1F" stroke="#141414" stroke-width="2.2" stroke-linejoin="round"/></svg>
+        </span>
+      </div>
+
+      <div class="container skills-layout">
+        <!-- Text & 2-col Skill Cards LEFT -->
+        <div class="skills-left reveal-up">
+          <span class="doodle-label">Core capabilities</span>
+          <h2 id="skills-heading" class="section-heading" data-draw-underline>
+            What I <span class="accent-orange">do</span> &amp; love doing
+            <svg class="heading-squiggle" viewBox="0 0 260 18" fill="none" aria-hidden="true">
+              <path class="squiggle-path" d="M4 12 C 48 3, 86 16, 134 8 C 180 2, 218 14, 256 7" stroke="#F26A1F" stroke-width="4" stroke-linecap="round"/>
+            </svg>
+          </h2>
+
+          <div class="skills-cards-grid">
+            <article class="skill-doodle-card tilt-left-sm">
+              <div class="skill-card-icon" aria-hidden="true">
+                <svg width="30" height="30" viewBox="0 0 32 32" fill="none"><path d="M11 10L5 16L11 22M21 10L27 16L21 22M18 7L14 25" stroke="#141414" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <h3>Programming</h3>
+              <p>Java (OOP &amp; Exception Handling), Python, PHP, and JavaScript (ES6 &amp; DOM).</p>
+            </article>
+
+            <article class="skill-doodle-card tilt-right-sm">
+              <div class="skill-card-icon" aria-hidden="true">
+                <svg width="30" height="30" viewBox="0 0 32 32" fill="none"><rect x="4" y="6" width="24" height="17" rx="3" fill="#FFE9DC" stroke="#141414" stroke-width="2.4"/><path d="M4 11H28M12 26H20M16 23V26" stroke="#141414" stroke-width="2.4" stroke-linecap="round"/></svg>
+              </div>
+              <h3>Frontend UI</h3>
+              <p>HTML5, CSS3, Bootstrap responsive web design, DOM manipulation, and React.</p>
+            </article>
+
+            <article class="skill-doodle-card tilt-right-sm">
+              <div class="skill-card-icon" aria-hidden="true">
+                <svg width="30" height="30" viewBox="0 0 32 32" fill="none"><rect x="5" y="5" width="22" height="9" rx="2.5" fill="#FFFFFF" stroke="#141414" stroke-width="2.4"/><rect x="5" y="18" width="22" height="9" rx="2.5" fill="#FFE9DC" stroke="#141414" stroke-width="2.4"/><circle cx="10" cy="9.5" r="1.5" fill="#F26A1F"/><circle cx="10" cy="22.5" r="1.5" fill="#141414"/></svg>
+              </div>
+              <h3>Backend &amp; APIs</h3>
+              <p>PHP server-side development, REST API integration, Spring Boot, Express.js, and Node.js.</p>
+            </article>
+
+            <article class="skill-doodle-card tilt-left-sm">
+              <div class="skill-card-icon" aria-hidden="true">
+                <svg width="30" height="30" viewBox="0 0 32 32" fill="none"><ellipse cx="16" cy="8" rx="10" ry="4" fill="#FFE9DC" stroke="#141414" stroke-width="2.4"/><path d="M6 8V16C6 18.2 10.5 20 16 20C21.5 20 26 18.2 26 16V8" stroke="#141414" stroke-width="2.4"/><path d="M6 16V24C6 26.2 10.5 28 16 28C21.5 28 26 26.2 26 24V16" stroke="#141414" stroke-width="2.4"/></svg>
+              </div>
+              <h3>Databases &amp; Core</h3>
+              <p>MySQL (Queries, Joins, Indexing, CRUD), Data Structures, Algorithms &amp; Debugging.</p>
+            </article>
+          </div>
+        </div>
+
+        <!-- Flat 2D Animated Doodle RIGHT (bottom aligned with cards) -->
+        <div class="skills-doodle-right reveal-up">
+          <div class="doodle-art-frame">
+            <svg viewBox="0 0 360 360" fill="none" aria-label="Hand-drawn sketchbook code and design doodle">
+              <circle cx="184" cy="186" r="134" fill="#FFE9DC"/>
+              <!-- Sketchpad -->
+              <rect x="64" y="64" width="232" height="236" rx="14" fill="#FFFFFF" stroke="#141414" stroke-width="3.2"/>
+              <line x1="64" y1="106" x2="296" y2="106" stroke="#141414" stroke-width="2.8"/>
+              <circle cx="88" cy="85" r="5" fill="#F26A1F" stroke="#141414" stroke-width="2"/>
+              <circle cx="108" cy="85" r="5" fill="#FFFFFF" stroke="#141414" stroke-width="2"/>
+              <circle cx="128" cy="85" r="5" fill="#141414"/>
+
+              <!-- Wireframe blocks inside sketchpad -->
+              <rect x="88" y="128" width="90" height="62" rx="8" fill="#FFE9DC" stroke="#141414" stroke-width="2.6"/>
+              <path d="M112 150L100 159L112 168M154 150L166 159L154 168" stroke="#F26A1F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+              <line x1="138" y1="145" x2="128" y2="173" stroke="#141414" stroke-width="2.6" stroke-linecap="round"/>
+
+              <line x1="194" y1="138" x2="270" y2="138" stroke="#141414" stroke-width="3" stroke-linecap="round"/>
+              <line x1="194" y1="158" x2="256" y2="158" stroke="#F26A1F" stroke-width="3" stroke-linecap="round"/>
+              <line x1="194" y1="178" x2="266" y2="178" stroke="#141414" stroke-width="3" stroke-linecap="round"/>
+
+              <!-- Bottom chart/API lines -->
+              <rect x="88" y="210" width="184" height="62" rx="8" fill="#FFFFFF" stroke="#141414" stroke-width="2.6"/>
+              <path class="doodle-pulse-line" d="M104 252 L134 232 L162 246 L196 222 L226 238 L254 220" stroke="#F26A1F" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+
+              <!-- Floating pencil & sparkle -->
+              <g class="anim-wiggle" transform="translate(262 36) rotate(22)">
+                <rect x="0" y="0" width="20" height="72" rx="3" fill="#F26A1F" stroke="#141414" stroke-width="2.8"/>
+                <polygon points="0,72 20,72 10,92" fill="#FFE9DC" stroke="#141414" stroke-width="2.8" stroke-linejoin="round"/>
+              </g>
+              <path class="anim-spin" style="transform-origin: 48px 258px;" d="M48 242L52 254L64 258L52 262L48 274L44 262L32 258L44 254Z" fill="#F26A1F" stroke="#141414" stroke-width="2.4"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DIVIDER 3 -->
+    <div class="plane-divider" data-plane-divider aria-hidden="true">
+      <svg class="plane-track-svg" viewBox="0 0 1200 100" fill="none" preserveAspectRatio="none">
+        <path class="plane-path" d="M20 70 C 260 10, 460 95, 680 38 C 860 -8, 1020 82, 1180 30" stroke="#141414" stroke-width="2.5" stroke-dasharray="10 10" stroke-linecap="round"/>
+      </svg>
+      <div class="paper-plane">
+        <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
+          <polygon points="3,18 33,8 22,30 16,21" fill="#F26A1F" stroke="#141414" stroke-width="2.4" stroke-linejoin="round"/>
+          <line x1="33" y1="8" x2="16" y2="21" stroke="#141414" stroke-width="2.2"/>
+        </svg>
+      </div>
+    </div>
+
+    <!-- 5. TOOLS SECTION ("Tools I'm fluent in": Doodle LEFT, Text RIGHT) -->
+    <section class="section tools-section" id="tools" aria-labelledby="tools-heading">
+      <div class="margin-doodles" aria-hidden="true">
+        <span class="doodle-item doodle-left doodle-pos-1 anim-wiggle">
+          <!-- Crayon -->
+          <svg width="36" height="36" viewBox="0 0 38 38" fill="none"><g transform="rotate(-30 19 19)"><rect x="13" y="6" width="12" height="22" rx="2" fill="#F26A1F" stroke="#141414" stroke-width="2.4"/><polygon points="13,28 25,28 19,35" fill="#FFE9DC" stroke="#141414" stroke-width="2.4"/><line x1="13" y1="12" x2="25" y2="12" stroke="#141414" stroke-width="2.2"/><line x1="13" y1="22" x2="25" y2="22" stroke="#141414" stroke-width="2.2"/></g></svg>
+        </span>
+        <span class="doodle-item doodle-right doodle-pos-2 anim-float">
+          <!-- Paint drop -->
+          <svg width="30" height="34" viewBox="0 0 32 36" fill="none"><path d="M16 4C16 4 6 16 6 23C6 28.5 10.5 33 16 33C21.5 33 26 28.5 26 23C26 16 16 4 16 4Z" fill="#FFE9DC" stroke="#F26A1F" stroke-width="2.5"/></svg>
+        </span>
+      </div>
+
+      <div class="container tools-layout">
+        <!-- Doodle LEFT -->
+        <div class="tools-doodle-left reveal-up">
+          <div class="doodle-art-frame">
+            <svg viewBox="0 0 360 340" fill="none" aria-label="Hand-drawn developer toolkit doodle">
+              <circle cx="176" cy="176" r="126" fill="#FFE9DC"/>
+              <!-- Toolbox / Sketchbook -->
+              <rect x="68" y="102" width="224" height="162" rx="16" fill="#FFFFFF" stroke="#141414" stroke-width="3.2"/>
+              <path d="M132 102V78C132 70 138 66 146 66H214C222 66 228 70 228 78V102" stroke="#141414" stroke-width="3.2"/>
+              <line x1="68" y1="164" x2="292" y2="164" stroke="#141414" stroke-width="2.8"/>
+              <rect x="160" y="150" width="40" height="28" rx="6" fill="#F26A1F" stroke="#141414" stroke-width="2.8"/>
+
+              <!-- Stickers & tools inside -->
+              <g class="anim-float">
+                <circle cx="116" cy="216" r="24" fill="#FFE9DC" stroke="#141414" stroke-width="2.6"/>
+                <path d="M107 216L113 222L126 209" stroke="#F26A1F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+              </g>
+              <g class="anim-wiggle" style="transform-origin: 244px 216px;">
+                <rect x="218" y="192" width="52" height="46" rx="8" fill="#FFFFFF" stroke="#141414" stroke-width="2.6"/>
+                <path d="M232 210L244 218L232 226M246 226H258" stroke="#141414" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+              </g>
+            </svg>
+          </div>
+        </div>
+
+        <!-- Tools Badges RIGHT -->
+        <div class="tools-right reveal-up">
+          <span class="doodle-label">Daily stack</span>
+          <h2 id="tools-heading" class="section-heading" data-draw-underline>
+            <span class="accent-orange">Tools</span> I'm fluent in
+            <svg class="heading-squiggle" viewBox="0 0 260 18" fill="none" aria-hidden="true">
+              <path class="squiggle-path" d="M4 12 C 44 4, 82 16, 128 8 C 176 2, 214 14, 256 7" stroke="#F26A1F" stroke-width="4" stroke-linecap="round"/>
+            </svg>
+          </h2>
+          <p class="body-para">
+            Platforms, local server environments, IDEs, and AI coding assistants I use daily to write, test, debug, and ship web applications.
+          </p>
+
+          <div class="tools-badges-grid">
+            <div class="tool-badge-item bob-1">
+              <span class="tool-round-badge">Gh</span>
+              <span class="tool-name">GitHub</span>
+            </div>
+            <div class="tool-badge-item bob-2">
+              <span class="tool-round-badge">Vs</span>
+              <span class="tool-name">VS Code</span>
+            </div>
+            <div class="tool-badge-item bob-3">
+              <span class="tool-round-badge">Ec</span>
+              <span class="tool-name">Eclipse</span>
+            </div>
+            <div class="tool-badge-item bob-4">
+              <span class="tool-round-badge">Xm</span>
+              <span class="tool-name">XAMPP</span>
+            </div>
+            <div class="tool-badge-item bob-1">
+              <span class="tool-round-badge">Ap</span>
+              <span class="tool-name">Apache</span>
+            </div>
+            <div class="tool-badge-item bob-2">
+              <span class="tool-round-badge">Ge</span>
+              <span class="tool-name">Google Gemini</span>
+            </div>
+            <div class="tool-badge-item bob-3">
+              <span class="tool-round-badge">Cl</span>
+              <span class="tool-name">Claude</span>
+            </div>
+            <div class="tool-badge-item bob-4">
+              <span class="tool-round-badge">Cg</span>
+              <span class="tool-name">ChatGPT</span>
+            </div>
+            <div class="tool-badge-item bob-1">
+              <span class="tool-round-badge">Wh</span>
+              <span class="tool-name">Web Hosting</span>
+            </div>
+            <div class="tool-badge-item bob-2">
+              <span class="tool-round-badge">Dm</span>
+              <span class="tool-name">Domain &amp; SSL</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DIVIDER 4 -->
+    <div class="plane-divider" data-plane-divider aria-hidden="true">
+      <svg class="plane-track-svg" viewBox="0 0 1200 100" fill="none" preserveAspectRatio="none">
+        <path class="plane-path" d="M1180 70 C 920 12, 710 92, 490 36 C 310 -8, 160 80, 20 28" stroke="#141414" stroke-width="2.5" stroke-dasharray="10 10" stroke-linecap="round"/>
+      </svg>
+      <div class="paper-plane">
+        <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
+          <polygon points="3,18 33,8 22,30 16,21" fill="#F26A1F" stroke="#141414" stroke-width="2.4" stroke-linejoin="round"/>
+          <line x1="33" y1="8" x2="16" y2="21" stroke="#141414" stroke-width="2.2"/>
+        </svg>
+      </div>
+    </div>
+
+    <!-- 6. EXPERIENCE & WORK SECTION ("Where my pencil has been") -->
+    <section class="section experience-section" id="experience" aria-labelledby="experience-heading">
+      <div class="margin-doodles" aria-hidden="true">
+        <span class="doodle-item doodle-left doodle-pos-1 anim-spin">
+          <svg width="34" height="34" viewBox="0 0 36 36" fill="none"><path d="M18 3L21.8 13.8L33 15.2L24.5 22.8L27 34L18 28.2L9 34L11.5 22.8L3 15.2L14.2 13.8Z" fill="#FFFFFF" stroke="#141414" stroke-width="2.4"/></svg>
+        </span>
+        <span class="doodle-item doodle-right doodle-pos-1 anim-wiggle">
+          <svg width="36" height="36" viewBox="0 0 38 38" fill="none"><rect x="6" y="8" width="26" height="22" rx="4" fill="#FFE9DC" stroke="#141414" stroke-width="2.4"/><line x1="6" y1="15" x2="32" y2="15" stroke="#141414" stroke-width="2.2"/><circle cx="12" cy="11.5" r="1.5" fill="#F26A1F"/></svg>
+        </span>
+        <span class="doodle-item doodle-left doodle-pos-2 anim-float">
+          <svg width="32" height="32" viewBox="0 0 34 34" fill="none"><path d="M17 29C17 29 5 21.5 5 12.5C5 8.5 8.2 5.5 12 5.5C14.5 5.5 16.2 7 17 8.8C17.8 7 19.5 5.5 22 5.5C25.8 5.5 29 8.5 29 12.5C29 21.5 17 29 17 29Z" fill="#FFFFFF" stroke="#F26A1F" stroke-width="2.5"/></svg>
+        </span>
+        <span class="doodle-item doodle-right doodle-pos-2 anim-wiggle">
+          <svg width="36" height="36" viewBox="0 0 38 38" fill="none"><path d="M8 28L12 10L20 14L28 8L30 28H8Z" fill="#FFE9DC" stroke="#141414" stroke-width="2.4" stroke-linejoin="round"/></svg>
+        </span>
+      </div>
+
+      <div class="container">
+        <!-- Top Intro: Text LEFT, Larger Experience Doodle RIGHT -->
+        <div class="exp-intro-grid">
+          <div class="exp-intro-text reveal-up">
+            <span class="doodle-label">Career &amp; Builds</span>
+            <h2 id="experience-heading" class="section-heading" data-draw-underline>
+              Where my <span class="accent-orange">pencil</span> has been
+              <svg class="heading-squiggle" viewBox="0 0 260 18" fill="none" aria-hidden="true">
+                <path class="squiggle-path" d="M4 12 C 44 3, 84 16, 132 8 C 178 2, 218 14, 256 7" stroke="#F26A1F" stroke-width="4" stroke-linecap="round"/>
+              </svg>
+            </h2>
+            <p class="body-para">
+              From hands-on internships building frontend and PHP/MySQL backends to live production platforms—here is the timeline of roles and real-world applications I have worked on.
+            </p>
+          </div>
+
+          <div class="exp-intro-doodle reveal-up">
+            <svg viewBox="0 0 400 320" fill="none" aria-label="Hand-drawn timeline journey doodle">
+              <circle cx="206" cy="160" r="128" fill="#FFE9DC"/>
+              <!-- Map / Timeline board -->
+              <rect x="54" y="48" width="292" height="220" rx="18" fill="#FFFFFF" stroke="#141414" stroke-width="3.2"/>
+              <path d="M90 214 C 138 140, 180 220, 224 148 C 258 94, 294 134, 314 96" stroke="#141414" stroke-width="3" stroke-dasharray="8 8" stroke-linecap="round"/>
+              <circle cx="90" cy="214" r="10" fill="#F26A1F" stroke="#141414" stroke-width="2.6"/>
+              <circle cx="178" cy="178" r="10" fill="#FFFFFF" stroke="#141414" stroke-width="2.6"/>
+              <circle cx="246" cy="126" r="10" fill="#F26A1F" stroke="#141414" stroke-width="2.6"/>
+              <g class="anim-float">
+                <polygon points="292,98 332,78 318,118 308,104" fill="#F26A1F" stroke="#141414" stroke-width="2.6" stroke-linejoin="round"/>
+              </g>
+              <g class="anim-wiggle" style="transform-origin: 102px 92px;">
+                <rect x="78" y="74" width="68" height="36" rx="8" fill="#FFE9DC" stroke="#141414" stroke-width="2.4"/>
+                <line x1="90" y1="88" x2="134" y2="88" stroke="#141414" stroke-width="2.4" stroke-linecap="round"/>
+                <line x1="90" y1="98" x2="120" y2="98" stroke="#F26A1F" stroke-width="2.4" stroke-linecap="round"/>
+              </g>
+            </svg>
+          </div>
+        </div>
+
+        <!-- Timeline -->
+        <div class="timeline-wrap">
+          <svg class="timeline-center-line" viewBox="0 0 40 1200" fill="none" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M20 0 C 32 100, 8 200, 20 300 C 32 400, 8 500, 20 600 C 32 700, 8 800, 20 900 C 32 1000, 8 1100, 20 1200" stroke="#141414" stroke-width="3" stroke-dasharray="10 10"/>
+          </svg>
+
+          <!-- Job 01: Full-width text card (no screenshots) -->
+          <article class="timeline-row timeline-full reveal-up">
+            <div class="job-card job-card-full">
+              <div class="job-card-head">
+                <span class="job-num-badge">01</span>
+                <div class="job-meta">
+                  <span class="job-date">7 Months (May 2026 – November 2026)</span>
+                  <h3>Full Stack Development</h3>
+                  <p class="job-company">Dragon Media IT Solution</p>
+                </div>
+                <span class="job-doodle-icon" aria-hidden="true">
+                  <svg width="34" height="34" viewBox="0 0 36 36" fill="none"><rect x="4" y="6" width="28" height="20" rx="4" fill="#FFE9DC" stroke="#141414" stroke-width="2.4"/><path d="M12 14L8 17L12 20M24 14L28 17L24 20M20 12L16 22" stroke="#141414" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span>
+              </div>
+              <ul class="job-bullets">
+                <li>Contributed to web application development across frontend interfaces, server-side functionality, and database integration.</li>
+                <li>Implemented responsive web pages and interactive UI using HTML, CSS, JavaScript, and PHP.</li>
+                <li>Worked with database-driven features and REST API integration between application components.</li>
+                <li>Participated in debugging, functionality testing, and iterative improvements.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Work 02: Card LEFT / Single Polaroid RIGHT (whole image ~88% width) -->
+          <article class="timeline-row timeline-split reveal-up">
+            <div class="job-card">
+              <div class="job-card-head">
+                <span class="job-num-badge">02</span>
+                <div class="job-meta">
+                  <span class="job-date">Live Project</span>
+                  <h3>Aadal Vallan Samrajiyam</h3>
+                  <p class="job-company">PHP • MySQL • JavaScript DOM • REST API</p>
+                </div>
+              </div>
+              <ul class="job-bullets">
+                <li>Online registration system with payment integration and user dashboards.</li>
+                <li>Admin panel for payment verification, payment proof uploads, and registration management.</li>
+                <li>Automated Guru notifications and customizable Guru-wise &amp; zone-wise seat allocation reports.</li>
+              </ul>
+              <a href="https://aadalvallansamrajyam.in" target="_blank" rel="noopener noreferrer" class="btn btn-white btn-sm">Visit aadalvallansamrajyam.in</a>
+            </div>
+
+            <div class="polaroid-slot">
+              <button
+                type="button"
+                class="polaroid-photo-btn tilt-right-sm"
+                data-lightbox-src="assets/images/projects/aadal-vallan.webp"
+                data-lightbox-caption="Aadal Vallan Samrajiyam — Online Registration & Seat Allocation Platform"
+                aria-label="Open Aadal Vallan Samrajiyam image in lightbox"
+              >
+                <span class="polaroid-tape" aria-hidden="true"></span>
+                <img
+                  src="assets/images/projects/aadal-vallan.webp"
+                  alt="Aadal Vallan Samrajiyam showcase visual"
+                  class="polaroid-img-whole"
+                  width="1672"
+                  height="941"
+                  loading="lazy"
+                >
+                <span class="polaroid-hand-caption">Aadal Vallan Samrajiyam</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Work 04: Single Polaroid LEFT / Card RIGHT (reversed) -->
+          <article class="timeline-row timeline-split timeline-reverse reveal-up">
+            <div class="polaroid-slot">
+              <button
+                type="button"
+                class="polaroid-photo-btn tilt-left-sm"
+                data-lightbox-src="assets/images/projects/cyber-gate.webp"
+                data-lightbox-caption="Cyber Gate — Geolocation Attendance & Payroll System"
+                aria-label="Open Cyber Gate image in lightbox"
+              >
+                <span class="polaroid-tape" aria-hidden="true"></span>
+                <img
+                  src="assets/images/projects/cyber-gate.webp"
+                  alt="Cyber Gate attendance management system visual"
+                  class="polaroid-img-whole"
+                  width="1672"
+                  height="941"
+                  loading="lazy"
+                >
+                <span class="polaroid-hand-caption">Cyber Gate</span>
+              </button>
+            </div>
+
+            <div class="job-card">
+                <div class="job-card-head">
+                  <span class="job-num-badge">03</span>
+                  <div class="job-meta">
+                    <span class="job-date">Live Project</span>
+                    <h3>Cyber Gate</h3>
+                    <p class="job-company">Geolocation API • MySQL • Session Management • REST API</p>
+                  </div>
+                </div>
+              <ul class="job-bullets">
+                <li>Responsive attendance management system with separate Staff and Admin interfaces.</li>
+                <li>Geolocation-based attendance tracking with punch-in/punch-out and late-arrival monitoring.</li>
+                <li>Attendance reports and salary calculation features based on working hours.</li>
+              </ul>
+              <a href="https://cybergate.dragonmedia.in" target="_blank" rel="noopener noreferrer" class="btn btn-white btn-sm">Visit cybergate.dragonmedia.in</a>
+            </div>
+          </article>
+
+          <!-- Work 05: Card LEFT / Single Polaroid RIGHT -->
+          <article class="timeline-row timeline-split reveal-up">
+            <div class="job-card">
+              <div class="job-card-head">
+                <span class="job-num-badge">04</span>
+                <div class="job-meta">
+                  <span class="job-date">Live Project</span>
+                  <h3>Strike Sense</h3>
+                  <p class="job-company">EmailJS • MySQL • Angel One API • Digital Signature</p>
+                </div>
+              </div>
+              <ul class="job-bullets">
+                <li>Dynamic financial services platform featuring Indian stock market and Forex strategies.</li>
+                <li>Separate Customer and Admin dashboards with EmailJS and Angel One API integration.</li>
+                <li>Invoice generation with customer signature capture and digital signature support.</li>
+              </ul>
+              <a href="https://strikesense.in" target="_blank" rel="noopener noreferrer" class="btn btn-white btn-sm">Visit strikesense.in</a>
+            </div>
+
+            <div class="polaroid-slot">
+              <button
+                type="button"
+                class="polaroid-photo-btn tilt-right-sm"
+                data-lightbox-src="assets/images/projects/strikesense.webp"
+                data-lightbox-caption="Strike Sense — Financial Services & Strategy Platform"
+                aria-label="Open Strike Sense image in lightbox"
+              >
+                <span class="polaroid-tape" aria-hidden="true"></span>
+                <img
+                  src="assets/images/projects/strikesense.webp"
+                  alt="Strike Sense financial platform visual"
+                  class="polaroid-img-whole"
+                  width="1672"
+                  height="941"
+                  loading="lazy"
+                >
+                <span class="polaroid-hand-caption">Strike Sense</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Work 05: Single Polaroid LEFT / Card RIGHT -->
+          <article class="timeline-row timeline-split timeline-reverse reveal-up">
+            <div class="polaroid-slot">
+              <button
+                type="button"
+                class="polaroid-photo-btn tilt-left-sm"
+                data-lightbox-src="assets/images/projects/kmcollections.webp"
+                data-lightbox-caption="KM Collections — E-Commerce Fashion Website"
+                aria-label="Open KM Collections image in lightbox"
+              >
+                <span class="polaroid-tape" aria-hidden="true"></span>
+                <img
+                  src="assets/images/projects/kmcollections.webp"
+                  alt="KM Collections e-commerce fashion website visual"
+                  class="polaroid-img-whole"
+                  width="1024"
+                  height="576"
+                  loading="lazy"
+                >
+                <span class="polaroid-hand-caption">KM Collections</span>
+              </button>
+            </div>
+
+            <div class="job-card">
+              <div class="job-card-head">
+                <span class="job-num-badge">05</span>
+                <div class="job-meta">
+                  <span class="job-date">Live Project</span>
+                  <h3>KM Collections</h3>
+                  <p class="job-company">E-Commerce • Catalog &amp; Cart • WA Integration • UPI</p>
+                </div>
+              </div>
+              <ul class="job-bullets">
+                <li>Responsive e-commerce fashion website featuring sarees, kurti sets, tops, and ethnic wear collections.</li>
+                <li>Product catalog browsing, search, pricing, discount offers, coupons, and shopping cart features.</li>
+                <li>Fashion video previews, delivery availability checking, and direct UPI payment ordering options.</li>
+              </ul>
+              <a href="https://www.kmcollections.in/" target="_blank" rel="noopener noreferrer" class="btn btn-white btn-sm">Visit kmcollections.in</a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Education & Certifications Summary Cards (from resume.pdf) -->
+        <div class="edu-cert-band reveal-up">
+          <div class="edu-box">
+            <span class="doodle-label">Education</span>
+            <ul class="edu-list">
+              <li>
+                <strong>B.Sc. Computer Science</strong> — Rajah Serfoji Government College, Thanjavur
+                <span class="edu-tag">2023–2026 • 75.92%</span>
+              </li>
+              <li>
+                <strong>HSC (12th)</strong> — Amalraj Matriculation Higher Secondary School, Thiruvaiyaru
+                <span class="edu-tag">2022–2023 • 69%</span>
+              </li>
+            </ul>
+          </div>
+          <div class="cert-box">
+            <span class="doodle-label">Certifications</span>
+            <ul class="cert-tags-list">
+              <li>Back End Development and APIs — freeCodeCamp (2025)</li>
+              <li>Git &amp; GitHub — Codecademy (2025)</li>
+              <li>Responsive Web Design — freeCodeCamp (2025)</li>
+              <li>JavaScript Algorithms and Data Structures — freeCodeCamp (2025)</li>
+              <li>English &amp; Tamil Typewriting — Senior Grade</li>
+              <li>ISYSWAY Technologies Web Development — 2025</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DIVIDER 5 -->
+    <div class="plane-divider" data-plane-divider aria-hidden="true">
+      <svg class="plane-track-svg" viewBox="0 0 1200 100" fill="none" preserveAspectRatio="none">
+        <path class="plane-path" d="M20 70 C 260 10, 460 95, 680 38 C 860 -8, 1020 82, 1180 30" stroke="#141414" stroke-width="2.5" stroke-dasharray="10 10" stroke-linecap="round"/>
+      </svg>
+      <div class="paper-plane">
+        <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
+          <polygon points="3,18 33,8 22,30 16,21" fill="#F26A1F" stroke="#141414" stroke-width="2.4" stroke-linejoin="round"/>
+          <line x1="33" y1="8" x2="16" y2="21" stroke="#141414" stroke-width="2.2"/>
+        </svg>
+      </div>
+    </div>
+
+    <!-- 7. CONTACT SECTION -->
+    <section class="section contact-section" id="contact" aria-labelledby="contact-heading">
+      <div class="margin-doodles" aria-hidden="true">
+        <span class="doodle-item doodle-left doodle-pos-1 anim-float">
+          <svg width="34" height="34" viewBox="0 0 36 36" fill="none"><rect x="4" y="8" width="28" height="20" rx="4" fill="#FFFFFF" stroke="#141414" stroke-width="2.4"/><path d="M6 10L18 20L30 10" stroke="#F26A1F" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+        <span class="doodle-item doodle-right doodle-pos-1 anim-spin">
+          <svg width="32" height="32" viewBox="0 0 34 34" fill="none"><path d="M17 3L19.5 14.5L31 17L19.5 19.5L17 31L14.5 19.5L3 17L14.5 14.5Z" fill="#FFE9DC" stroke="#141414" stroke-width="2.2"/></svg>
+        </span>
+      </div>
+
+      <div class="container contact-container reveal-up">
+        <span class="doodle-label">Say hello</span>
+        <h2 id="contact-heading" class="section-heading contact-big-title" data-draw-underline>
+          Let's <span class="accent-orange">draw</span> something together!
+          <svg class="heading-squiggle" viewBox="0 0 300 18" fill="none" aria-hidden="true">
+            <path class="squiggle-path" d="M4 12 C 54 3, 98 16, 152 8 C 204 2, 248 14, 296 7" stroke="#F26A1F" stroke-width="4" stroke-linecap="round"/>
+          </svg>
+        </h2>
+
+        <div class="contact-cards-grid">
+          <a
+            href="mailto:sahanaramalingam20@gmail.com?subject=Portfolio%20Inquiry%20for%20Sahana%20R"
+            class="contact-card js-smart-email"
+            data-email="sahanaramalingam20@gmail.com"
+            data-subject="Portfolio Inquiry for Sahana R"
+          >
+            <span class="contact-card-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 32 32" fill="none"><rect x="4" y="7" width="24" height="18" rx="3" fill="#FFE9DC" stroke="#141414" stroke-width="2.4"/><path d="M5 9L16 18L27 9" stroke="#141414" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <span class="contact-card-label">Email</span>
+            <span class="contact-card-value">sahanaramalingam20@gmail.com</span>
+          </a>
+
+          <a href="tel:+919361730744" class="contact-card">
+            <span class="contact-card-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 32 32" fill="none"><path d="M9 5H13L15 11L12 13C13.5 16 16 18.5 19 20L21 17L27 19V23C27 25 25 27 23 27C13.6 26.4 5.6 18.4 5 9C5 7 7 5 9 5Z" fill="#FFE9DC" stroke="#141414" stroke-width="2.4" stroke-linejoin="round"/></svg>
+            </span>
+            <span class="contact-card-label">Phone</span>
+            <span class="contact-card-value">+91 93617 30744</span>
+          </a>
+
+          <div class="contact-card">
+            <span class="contact-card-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 32 32" fill="none"><path d="M16 28C16 28 25 20 25 13C25 8 21 4 16 4C11 4 7 8 7 13C7 20 16 28 16 28Z" fill="#FFE9DC" stroke="#141414" stroke-width="2.4"/><circle cx="16" cy="13" r="3.5" fill="#F26A1F" stroke="#141414" stroke-width="2.2"/></svg>
+            </span>
+            <span class="contact-card-label">City</span>
+            <span class="contact-card-value">Ariyalur, Tamil Nadu</span>
+          </div>
+        </div>
+
+        <div class="contact-cta-row">
+          <a
+            href="mailto:sahanaramalingam20@gmail.com?subject=Starting%20a%20Project%20with%20Sahana%20R"
+            class="btn btn-orange js-smart-email"
+            data-email="sahanaramalingam20@gmail.com"
+            data-subject="Starting a Project with Sahana R"
+          >
+            Start a project
+          </a>
+          <a href="assets/resume/resume.pdf" download="Sahana_R_Resume.pdf" class="btn btn-white">
+            Download resume
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 8. FOOTER (Black bar with logo and one-line credit) -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a href="#hero" class="nav-logo footer-logo" aria-label="Back to top">
+        <span class="nav-logo-text">Sahana</span><span class="nav-logo-dot" aria-hidden="true">.</span>
+      </a>
+      <p class="footer-credit">
+        &copy; <span id="footerYear">2026</span> Sahana R &bull; Sketched &amp; coded by hand with HTML, CSS &amp; JavaScript.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal for Polaroid Work Photos -->
+  <div id="lightboxModal" class="lightbox-modal" role="dialog" aria-modal="true" aria-labelledby="lightboxCaption" hidden>
+    <div class="lightbox-backdrop" data-lightbox-close></div>
+    <div class="lightbox-dialog">
+      <button type="button" id="lightboxClose" class="lightbox-close" aria-label="Close image preview">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M6 6L18 18M18 6L6 20" stroke="#141414" stroke-width="2.8" stroke-linecap="round"/>
+        </svg>
+      </button>
+      <img id="lightboxImg" src="" alt="" class="lightbox-img">
+      <p id="lightboxCaption" class="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <!-- Self-hosted Lenis + Main Script (No CDN) -->
+  <script src="assets/vendor/lenis.min.js" defer></script>
+  <script src="main.js" defer></script>
+</body>
+</html>

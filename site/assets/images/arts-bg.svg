@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600" fill="none">
+  <!-- Subtle flat 2D sketchbook background pattern in #141414 and #F26A1F -->
+  <g opacity="0.16" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Sketchbook grid dots -->
+    <circle cx="40" cy="40" r="2.2" fill="#141414"/>
+    <circle cx="160" cy="70" r="2.2" fill="#F26A1F"/>
+    <circle cx="310" cy="45" r="2.2" fill="#141414"/>
+    <circle cx="480" cy="80" r="2.2" fill="#F26A1F"/>
+    <circle cx="90" cy="240" r="2.2" fill="#F26A1F"/>
+    <circle cx="280" cy="210" r="2.2" fill="#141414"/>
+    <circle cx="430" cy="260" r="2.2" fill="#141414"/>
+    <circle cx="550" cy="220" r="2.2" fill="#F26A1F"/>
+    <circle cx="70" cy="440" r="2.2" fill="#141414"/>
+    <circle cx="240" cy="480" r="2.2" fill="#F26A1F"/>
+    <circle cx="390" cy="430" r="2.2" fill="#141414"/>
+    <circle cx="520" cy="510" r="2.2" fill="#F26A1F"/>
+
+    <!-- Pencil doodle -->
+    <g transform="translate(75 95) rotate(-22)">
+      <rect x="0" y="0" width="58" height="14" rx="2" stroke="#141414" stroke-width="2.2"/>
+      <polygon points="58,0 74,7 58,14" stroke="#141414" stroke-width="2.2" fill="#FFE9DC"/>
+      <line x1="12" y1="0" x2="12" y2="14" stroke="#F26A1F" stroke-width="2.2"/>
+    </g>
+
+    <!-- Code brackets doodle -->
+    <path d="M235 88 L215 106 L235 124" stroke="#F26A1F" stroke-width="2.5"/>
+    <path d="M275 88 L295 106 L275 124" stroke="#F26A1F" stroke-width="2.5"/>
+    <line x1="262" y1="84" x2="248" y2="128" stroke="#141414" stroke-width="2.2"/>
+
+    <!-- Swirl -->
+    <path d="M415 125 C415 112 432 108 438 119 C444 131 430 144 416 140 C398 135 397 109 415 98 C435 86 458 103 456 128" stroke="#141414" stroke-width="2.2"/>
+
+    <!-- Star -->
+    <path d="M525 140 L531 156 L548 158 L535 169 L539 186 L525 177 L511 186 L515 169 L502 158 L519 156 Z" stroke="#F26A1F" stroke-width="2.2" fill="#FFE9DC"/>
+
+    <!-- Paintbrush -->
+    <g transform="translate(150 300) rotate(28)">
+      <path d="M0 8 L52 8 L52 16 L0 16 Z" stroke="#141414" stroke-width="2.2"/>
+      <path d="M52 6 C66 4 74 10 76 12 C68 18 58 18 52 18 Z" stroke="#F26A1F" stroke-width="2.2" fill="#FFE9DC"/>
+    </g>
+
+    <!-- Paper plane -->
+    <g transform="translate(340 285) rotate(-14)">
+      <polygon points="0,18 54,0 38,34 26,22" stroke="#141414" stroke-width="2.2" fill="#FFFFFF"/>
+      <line x1="54" y1="0" x2="26" y2="22" stroke="#F26A1F" stroke-width="2"/>
+    </g>
+
+    <!-- Squiggle wave -->
+    <path d="M44 370 Q 64 352 84 370 T 124 370 T 164 370" stroke="#F26A1F" stroke-width="2.4"/>
+
+    <!-- Browser sketch -->
+    <g transform="translate(455 345) rotate(8)">
+      <rect x="0" y="0" width="84" height="58" rx="8" stroke="#141414" stroke-width="2.2"/>
+      <line x1="0" y1="16" x2="84" y2="16" stroke="#141414" stroke-width="2"/>
+      <circle cx="12" cy="8" r="2.5" fill="#F26A1F"/>
+      <circle cx="22" cy="8" r="2.5" fill="#141414"/>
+      <line x1="14" y1="30" x2="54" y2="30" stroke="#F26A1F" stroke-width="2.2"/>
+      <line x1="14" y1="42" x2="68" y2="42" stroke="#141414" stroke-width="2"/>
+    </g>
+
+    <!-- Sparkle + Heart -->
+    <path d="M295 410 L300 426 L316 431 L300 436 L295 452 L290 436 L274 431 L290 426 Z" stroke="#141414" stroke-width="2" fill="#FFE9DC"/>
+    <path d="M140 520 C140 508 156 504 162 515 C168 504 184 508 184 520 C184 535 162 548 162 548 C162 548 140 535 140 520 Z" stroke="#F26A1F" stroke-width="2.2"/>
+
+    <!-- Paint palette -->
+    <g transform="translate(360 495) rotate(-10)">
+      <path d="M34 4 C14 4 2 18 2 34 C2 50 16 58 30 56 C38 55 40 46 36 42 C33 38 38 33 45 34 C55 35 62 28 62 19 C62 10 50 4 34 4 Z" stroke="#141414" stroke-width="2.2" fill="#FFFFFF"/>
+      <circle cx="18" cy="26" r="4" fill="#F26A1F"/>
+      <circle cx="30" cy="18" r="3.5" fill="#141414"/>
+      <circle cx="46" cy="20" r="3.5" fill="#F26A1F"/>
+    </g>
+  </g>
+</svg>
